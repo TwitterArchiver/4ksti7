@@ -1,0 +1,192 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075312744417632256",
+    "conversation_id": "2125083396234007004",
+    "created_at": "2026-11-24T04:53:25.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T05:53:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125090388063170982"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2125090388063170982",
+    "in_reply_to_user_id": "2075312744417632256",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125083396234007004",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "有没有觉得我的贴纸很可爱呀，其实我很希望自己是个男生，虽然这么说会被咔，我希望自己是个小正太"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2125083385127452672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX3QFGCbQAAbaD7.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075312744417632256",
+        "conversation_id": "2125083396234007004",
+        "created_at": "2026-11-24T04:53:25.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T05:53:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125090388063170982"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125090388063170982",
+        "in_reply_to_user_id": "2075312744417632256",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125083396234007004",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "有没有觉得我的贴纸很可爱呀，其实我很希望自己是个男生，虽然这么说会被咔，我希望自己是个小正太"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125083385127452672"
+          ]
+        },
+        "author_id": "2075312744417632256",
+        "conversation_id": "2125083396234007004",
+        "created_at": "2026-11-24T04:25:38.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T05:25:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125083396234007004"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/80Agmrex3z",
+              "end": 33,
+              "expanded_url": "https://x.com/4ksti7/status/2125083396234007004/photo/1",
+              "media_key": "3_2125083385127452672",
+              "start": 10,
+              "url": "https://t.co/80Agmrex3z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125083396234007004",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125083385127452672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 72,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "肋骨比奶子大，好虐 https://t.co/80Agmrex3z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡 \n因为od我的脑子不太好\nUWU可以给推好听的摇滚乐\nhide/の子",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2125090388063170982",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124194820650635264/_Zq8itin_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 746,
+          "following_count": 558,
+          "like_count": 4208,
+          "listed_count": 0,
+          "media_count": 132,
+          "tweet_count": 689
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

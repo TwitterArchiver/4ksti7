@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075312744417632256",
+    "conversation_id": "2114763724045304134",
+    "created_at": "2026-10-26T16:58:56.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T17:58:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114763724045304134"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/xilai4973/stat…",
+          "end": 39,
+          "expanded_url": "https://twitter.com/xilai4973/status/2114174285678006320",
+          "start": 16,
+          "url": "https://t.co/vK8afe3reL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114763724045304134",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114174285678006320",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我他妈不行了啊啊啊啊啊啊啊啊啊 https://t.co/vK8afe3reL"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 45813,
+        "height": 960,
+        "media_key": "13_2114174221186408448",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114174221186408448/img/qwZEE0aIHba_6v2Q.jpg",
+        "public_metrics": {
+          "view_count": 227992
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114174221186408448/vid/avc1/320x426/tpKhderqtNLPHRB_.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114174221186408448/vid/avc1/480x640/7H84x17ZfyIP9F59.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114174221186408448/vid/avc1/720x960/YoU2dc4hLlRHkoLQ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114174221186408448/pl/tqgruLumkSx67kzU.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075312744417632256",
+        "conversation_id": "2114763724045304134",
+        "created_at": "2026-10-26T16:58:56.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T17:58:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114763724045304134"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xilai4973/stat…",
+              "end": 39,
+              "expanded_url": "https://twitter.com/xilai4973/status/2114174285678006320",
+              "start": 16,
+              "url": "https://t.co/vK8afe3reL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114763724045304134",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114174285678006320",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我他妈不行了啊啊啊啊啊啊啊啊啊 https://t.co/vK8afe3reL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114174221186408448"
+          ]
+        },
+        "author_id": "1680629468589875201",
+        "conversation_id": "2114174285678006320",
+        "created_at": "2026-10-25T01:56:43.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T02:56:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114174285678006320"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3B8GHtKdvK",
+              "end": 38,
+              "expanded_url": "https://x.com/xilai4973/status/2114174285678006320/video/1",
+              "media_key": "13_2114174221186408448",
+              "start": 15,
+              "url": "https://t.co/3B8GHtKdvK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114174285678006320",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2114174221186408448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 675,
+          "impression_count": 332472,
+          "like_count": 4426,
+          "quote_count": 24,
+          "reply_count": 135,
+          "retweet_count": 203
+        },
+        "reply_settings": "everyone",
+        "text": "我的贪吃程度be like： https://t.co/3B8GHtKdvK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2114763724045304134",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108436339100356608/Tg9b_RFC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 591,
+          "following_count": 449,
+          "like_count": 3185,
+          "listed_count": 0,
+          "media_count": 120,
+          "tweet_count": 634
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-16T17:25:27.000Z",
+        "description": "习惯了近来平平淡淡的日子",
+        "id": "1680629468589875201",
+        "is_identity_verified": false,
+        "location": "瀛台",
+        "most_recent_tweet_id": "2114744900730413338",
+        "name": "白逍林",
+        "pinned_tweet_id": "2111414521331937457",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1680629468589875201/1792205201",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091207577225084928/qjnnFc2u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 537,
+          "following_count": 88,
+          "like_count": 3462,
+          "listed_count": 1,
+          "media_count": 45,
+          "tweet_count": 160
+        },
+        "url": "",
+        "username": "xilai4973",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

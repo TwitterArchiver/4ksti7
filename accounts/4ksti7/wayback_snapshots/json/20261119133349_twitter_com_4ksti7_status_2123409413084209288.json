@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123409400274817024"
+      ]
+    },
+    "author_id": "2075312744417632256",
+    "conversation_id": "2123409413084209288",
+    "created_at": "2026-11-19T13:33:49.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T14:33:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123409413084209288"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/r2uED3idiB",
+          "end": 79,
+          "expanded_url": "https://x.com/4ksti7/status/2123409413084209288/photo/1",
+          "media_key": "3_2123409400274817024",
+          "start": 56,
+          "url": "https://t.co/r2uED3idiB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123409413084209288",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123409400274817024"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "大岛亮介这个下颚线 谁羡慕了 反正科比都害怕了[捂脸] 马斯克都尿了 有多少妹妹想跟大岛亮介处对象 我都拒绝了 https://t.co/r2uED3idiB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 576,
+        "media_key": "3_2123409400274817024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXfdmWgbEAA2kpd.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123409400274817024"
+          ]
+        },
+        "author_id": "2075312744417632256",
+        "conversation_id": "2123409413084209288",
+        "created_at": "2026-11-19T13:33:49.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T14:33:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123409413084209288"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/r2uED3idiB",
+              "end": 79,
+              "expanded_url": "https://x.com/4ksti7/status/2123409413084209288/photo/1",
+              "media_key": "3_2123409400274817024",
+              "start": 56,
+              "url": "https://t.co/r2uED3idiB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123409413084209288",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123409400274817024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "大岛亮介这个下颚线 谁羡慕了 反正科比都害怕了[捂脸] 马斯克都尿了 有多少妹妹想跟大岛亮介处对象 我都拒绝了 https://t.co/r2uED3idiB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡 \nod完想听会摇滚乐",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2123409413084209288",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108436339100356608/Tg9b_RFC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 670,
+          "following_count": 521,
+          "like_count": 3852,
+          "listed_count": 0,
+          "media_count": 146,
+          "tweet_count": 711
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075312744417632256",
+    "conversation_id": "2125436058720690332",
+    "created_at": "2026-11-25T03:46:59.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T04:46:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125436058720690332"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/0u0hanako666/s…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/0u0hanako666/status/274885022207590401",
+          "start": 14,
+          "url": "https://t.co/KPgk4FaCGH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125436058720690332",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "274885022207590401",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "大伯你的米饭能分我一口吃吗 https://t.co/KPgk4FaCGH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 480,
+        "media_key": "3_274885022211784706",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/A9CWeKcCQAIh7kR.jpg",
+        "width": 320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075312744417632256",
+        "conversation_id": "2125436058720690332",
+        "created_at": "2026-11-25T03:46:59.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T04:46:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125436058720690332"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/0u0hanako666/s…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/0u0hanako666/status/274885022207590401",
+              "start": 14,
+              "url": "https://t.co/KPgk4FaCGH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125436058720690332",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "274885022207590401",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "大伯你的米饭能分我一口吃吗 https://t.co/KPgk4FaCGH"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_274885022211784706"
+          ]
+        },
+        "author_id": "899502186",
+        "conversation_id": "274885022207590401",
+        "created_at": "2012-12-01T14:37:51.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2012-12-01T15:07:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "274885022207590401"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TPBFtSR9",
+              "end": 92,
+              "expanded_url": "https://x.com/0u0HaNako666/status/274885022207590401/photo/1",
+              "media_key": "3_274885022211784706",
+              "start": 72,
+              "url": "http://t.co/TPBFtSR9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "274885022207590401",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_274885022211784706"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 69,
+          "quote_count": 2,
+          "reply_count": 32,
+          "retweet_count": 58
+        },
+        "reply_settings": "everyone",
+        "text": "お会計で10円玉がいっぱいあったから10円玉いっぱい出しちゃった…\n店員さんに失礼な事をしちゃいました。その事ばかり考えちゃって眠れません…。 http://t.co/TPBFtSR9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡 \n因为od我的脑子不太好\nUWU可以给推好听的摇滚乐\nhide/の子",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2125436058720690332",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124194820650635264/_Zq8itin_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 769,
+          "following_count": 570,
+          "like_count": 4257,
+          "listed_count": 0,
+          "media_count": 136,
+          "tweet_count": 709
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-10-23T08:30:24.000Z",
+        "description": "神聖かまってちゃん\n「進撃の巨人」 OP / ED他アニメ・映画主題歌、大体担当\n自主制作Pv：https://t.co/TSG9iEnYCk",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "youtube.com/user/vivaru",
+                "end": 71,
+                "expanded_url": "https://youtube.com/user/vivaru",
+                "start": 48,
+                "url": "https://t.co/TSG9iEnYCk"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/nekonokonekono…",
+                "end": 23,
+                "expanded_url": "http://lit.link/nekonokonekonoko",
+                "start": 0,
+                "url": "https://t.co/dKaVW0fg08"
+              }
+            ]
+          }
+        },
+        "id": "899502186",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124172515031572484",
+        "name": "の子",
+        "pinned_tweet_id": "2111788183654740075",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/899502186/1779634025",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058561149671727104/2IM1lRK__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 182348,
+          "following_count": 242,
+          "like_count": 370278,
+          "listed_count": 1345,
+          "media_count": 2806,
+          "tweet_count": 55502
+        },
+        "url": "https://t.co/dKaVW0fg08",
+        "username": "0u0HaNako666",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

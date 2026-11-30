@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124505585043599360"
+      ],
+      "media_source_tweet_id": [
+        "2124505588814238045"
+      ]
+    },
+    "author_id": "2075312744417632256",
+    "conversation_id": "2124868445070385349",
+    "created_at": "2026-11-23T14:11:30.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T15:11:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124868445070385349"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1292388588571639808",
+          "start": 3,
+          "username": "vvv_empty"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/jBQ7X3sApE",
+          "end": 70,
+          "expanded_url": "https://x.com/vvv_empty/status/2124505588814238045/photo/1",
+          "media_key": "3_2124505585043599360",
+          "start": 47,
+          "url": "https://t.co/jBQ7X3sApE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124868445070385349",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2124505585043599360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124505588814238045",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @vvv_empty: 三浦静香（Shizuka Miura）ー静香(Shizuka) https://t.co/jBQ7X3sApE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 618,
+        "media_key": "3_2124505585043599360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXvCks_bcAAx1ek.jpg",
+        "width": 494
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124505585043599360"
+          ],
+          "media_source_tweet_id": [
+            "2124505588814238045"
+          ]
+        },
+        "author_id": "2075312744417632256",
+        "conversation_id": "2124868445070385349",
+        "created_at": "2026-11-23T14:11:30.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T15:11:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124868445070385349"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1292388588571639808",
+              "start": 3,
+              "username": "vvv_empty"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jBQ7X3sApE",
+              "end": 70,
+              "expanded_url": "https://x.com/vvv_empty/status/2124505588814238045/photo/1",
+              "media_key": "3_2124505585043599360",
+              "start": 47,
+              "url": "https://t.co/jBQ7X3sApE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124868445070385349",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124505585043599360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124505588814238045",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @vvv_empty: 三浦静香（Shizuka Miura）ー静香(Shizuka) https://t.co/jBQ7X3sApE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124505585043599360"
+          ]
+        },
+        "author_id": "1292388588571639808",
+        "conversation_id": "2124505588814238045",
+        "created_at": "2026-11-22T14:09:38.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T15:09:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124505588814238045"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jBQ7X3sApE",
+              "end": 55,
+              "expanded_url": "https://x.com/vvv_empty/status/2124505588814238045/photo/1",
+              "media_key": "3_2124505585043599360",
+              "start": 32,
+              "url": "https://t.co/jBQ7X3sApE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124505588814238045",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124505585043599360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 1253,
+          "like_count": 77,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "三浦静香（Shizuka Miura）ー静香(Shizuka) https://t.co/jBQ7X3sApE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡 \n因为od我的脑子不太好\nUWU可以给推好听的摇滚乐\nhide/の子",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2124868445070385349",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124194820650635264/_Zq8itin_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 730,
+          "following_count": 553,
+          "like_count": 4143,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 677
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-09T09:14:01.000Z",
+        "description": "日本のサイケデリックを中心に、シューゲイズ、ポストパンク、オルタナティブ、インディー、実験音楽からアングララップまで。ジャンルに縛られず、アンダーグラウンドな音楽を掘っています。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "open.spotify.com/user/31cbra73w…",
+                "end": 23,
+                "expanded_url": "https://open.spotify.com/user/31cbra73weac5izf5tb2yop4uhqy?si=a8191f271c074083",
+                "start": 0,
+                "url": "https://t.co/NEWfCrl3Z1"
+              }
+            ]
+          }
+        },
+        "id": "1292388588571639808",
+        "is_identity_verified": false,
+        "location": "エルサルバドル",
+        "most_recent_tweet_id": "2124848000648483128",
+        "name": "Kの葬列",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1292388588571639808/1794569209",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121592551778205696/xQ-EYu6y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 530,
+          "following_count": 1066,
+          "like_count": 11131,
+          "listed_count": 0,
+          "media_count": 127,
+          "tweet_count": 349
+        },
+        "url": "https://t.co/NEWfCrl3Z1",
+        "username": "vvv_empty",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

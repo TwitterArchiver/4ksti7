@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075312744417632256",
+    "conversation_id": "2121669288692154524",
+    "created_at": "2026-11-17T01:14:03.000Z",
+    "display_text_range": [
+      13,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T02:14:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122498469084717200"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2079498495791091712",
+          "start": 0,
+          "username": "Alicechenh6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122498469084717200",
+    "in_reply_to_user_id": "2079498495791091712",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122391620675129454",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Alicechenh6 我还接呢！但业务只有图上这种QQ人🤲🏻🐼"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075312744417632256",
+        "conversation_id": "2121669288692154524",
+        "created_at": "2026-11-17T01:14:03.000Z",
+        "display_text_range": [
+          13,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T02:14:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122498469084717200"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2079498495791091712",
+              "start": 0,
+              "username": "Alicechenh6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122498469084717200",
+        "in_reply_to_user_id": "2079498495791091712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122391620675129454",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Alicechenh6 我还接呢！但业务只有图上这种QQ人🤲🏻🐼"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2079498495791091712",
+        "conversation_id": "2121669288692154524",
+        "created_at": "2026-11-16T18:09:29.000Z",
+        "display_text_range": [
+          8,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T19:09:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122391620675129454"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2075312744417632256",
+              "start": 0,
+              "username": "4ksti7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122391620675129454",
+        "in_reply_to_user_id": "2075312744417632256",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121669288692154524",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@4ksti7 凡 你接稿不接稿"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡 \nod完想听会摇滚乐",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2122498469084717200",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108436339100356608/Tg9b_RFC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 657,
+          "following_count": 499,
+          "like_count": 3604,
+          "listed_count": 0,
+          "media_count": 142,
+          "tweet_count": 699
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-21T09:29:18.000Z",
+        "description": "",
+        "id": "2079498495791091712",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122394161462829144",
+        "name": "あまみや ぶんえ",
+        "pinned_tweet_id": "2098880188688019485",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091289228550475776/1K9aIGM3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 15,
+          "like_count": 206,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 54
+        },
+        "url": "",
+        "username": "Alicechenh6",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2121669923726667776"
+      ]
+    },
+    "author_id": "2075312744417632256",
+    "conversation_id": "2121669956526043330",
+    "created_at": "2026-11-14T18:21:51.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T19:21:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121669956526043330"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 7,
+          "start": 0,
+          "tag": "SKC美術部"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/BDHZTDQw93",
+          "end": 31,
+          "expanded_url": "https://x.com/4ksti7/status/2121669956526043330/video/1",
+          "media_key": "13_2121669923726667776",
+          "start": 8,
+          "url": "https://t.co/BDHZTDQw93"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121669956526043330",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "13_2121669923726667776"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "#SKC美術部 https://t.co/BDHZTDQw93"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 2000,
+        "height": 720,
+        "media_key": "13_2121669923726667776",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121669923726667776/img/prsqwGSLuzLD2Vbi.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121669923726667776/vid/avc1/356x270/V7ZSiUxr3C57tlOd.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121669923726667776/vid/avc1/476x360/kIbgaUJNbG-w5P0R.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121669923726667776/vid/avc1/952x720/pcpklTSg5h2SOFJ7.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121669923726667776/pl/Ia8MZSX8FS8J0-1u.m3u8"
+          }
+        ],
+        "width": 952
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121669923726667776"
+          ]
+        },
+        "author_id": "2075312744417632256",
+        "conversation_id": "2121669956526043330",
+        "created_at": "2026-11-14T18:21:51.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T19:21:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121669956526043330"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 7,
+              "start": 0,
+              "tag": "SKC美術部"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BDHZTDQw93",
+              "end": 31,
+              "expanded_url": "https://x.com/4ksti7/status/2121669956526043330/video/1",
+              "media_key": "13_2121669923726667776",
+              "start": 8,
+              "url": "https://t.co/BDHZTDQw93"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121669956526043330",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2121669923726667776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "#SKC美術部 https://t.co/BDHZTDQw93"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡 \nod完想听会摇滚乐",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2121669956526043330",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108436339100356608/Tg9b_RFC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 649,
+          "following_count": 491,
+          "like_count": 3505,
+          "listed_count": 0,
+          "media_count": 138,
+          "tweet_count": 686
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

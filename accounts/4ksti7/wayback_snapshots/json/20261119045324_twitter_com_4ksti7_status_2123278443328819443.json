@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123278413180076032",
+        "3_2123278413171732480",
+        "3_2123278413104549889"
+      ]
+    },
+    "author_id": "2075312744417632256",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2123278443328819443",
+    "created_at": "2026-11-19T04:53:24.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T05:53:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123278443328819443"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/rBB7mPoLe4",
+          "end": 88,
+          "expanded_url": "https://x.com/4ksti7/status/2123278443328819443/photo/1",
+          "media_key": "3_2123278413180076032",
+          "start": 65,
+          "url": "https://t.co/rBB7mPoLe4"
+        },
+        {
+          "display_url": "pic.x.com/rBB7mPoLe4",
+          "end": 88,
+          "expanded_url": "https://x.com/4ksti7/status/2123278443328819443/photo/2",
+          "media_key": "3_2123278413171732480",
+          "start": 65,
+          "url": "https://t.co/rBB7mPoLe4"
+        },
+        {
+          "display_url": "pic.x.com/rBB7mPoLe4",
+          "end": 88,
+          "expanded_url": "https://x.com/4ksti7/status/2123278443328819443/photo/3",
+          "media_key": "3_2123278413104549889",
+          "start": 65,
+          "url": "https://t.co/rBB7mPoLe4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123278443328819443",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123278413180076032"
+      },
+      {
+        "media_key": "3_2123278413171732480"
+      },
+      {
+        "media_key": "3_2123278413104549889"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "斌哥也是美术生，他好像大三就确诊了，我不知道我后面会不会也变成这样，变成一个精神病天天发些莫名其妙的东西，我感觉他画画还挺好看的 https://t.co/rBB7mPoLe4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1463,
+        "media_key": "3_2123278413180076032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXdmd5jagAA_iv2.jpg",
+        "width": 1170
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123278413171732480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXdmd5hbMAATtIk.jpg",
+        "width": 946
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123278413104549889",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXdmd5RaEAEM7cm.jpg",
+        "width": 946
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123278413180076032",
+            "3_2123278413171732480",
+            "3_2123278413104549889"
+          ]
+        },
+        "author_id": "2075312744417632256",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123278443328819443",
+        "created_at": "2026-11-19T04:53:24.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T05:53:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123278443328819443"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rBB7mPoLe4",
+              "end": 88,
+              "expanded_url": "https://x.com/4ksti7/status/2123278443328819443/photo/1",
+              "media_key": "3_2123278413180076032",
+              "start": 65,
+              "url": "https://t.co/rBB7mPoLe4"
+            },
+            {
+              "display_url": "pic.x.com/rBB7mPoLe4",
+              "end": 88,
+              "expanded_url": "https://x.com/4ksti7/status/2123278443328819443/photo/2",
+              "media_key": "3_2123278413171732480",
+              "start": 65,
+              "url": "https://t.co/rBB7mPoLe4"
+            },
+            {
+              "display_url": "pic.x.com/rBB7mPoLe4",
+              "end": 88,
+              "expanded_url": "https://x.com/4ksti7/status/2123278443328819443/photo/3",
+              "media_key": "3_2123278413104549889",
+              "start": 65,
+              "url": "https://t.co/rBB7mPoLe4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123278443328819443",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123278413180076032"
+          },
+          {
+            "media_key": "3_2123278413171732480"
+          },
+          {
+            "media_key": "3_2123278413104549889"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "斌哥也是美术生，他好像大三就确诊了，我不知道我后面会不会也变成这样，变成一个精神病天天发些莫名其妙的东西，我感觉他画画还挺好看的 https://t.co/rBB7mPoLe4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡 \nod完想听会摇滚乐",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2123278443328819443",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108436339100356608/Tg9b_RFC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 669,
+          "following_count": 516,
+          "like_count": 3795,
+          "listed_count": 0,
+          "media_count": 144,
+          "tweet_count": 707
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

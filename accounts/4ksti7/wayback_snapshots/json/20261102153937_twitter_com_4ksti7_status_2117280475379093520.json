@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117280429254356992"
+      ]
+    },
+    "author_id": "2075312744417632256",
+    "conversation_id": "2117280475379093520",
+    "created_at": "2026-11-02T15:39:37.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T16:39:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117280475379093520"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/zqZoTe3MFO",
+          "end": 27,
+          "expanded_url": "https://x.com/4ksti7/status/2117280475379093520/photo/1",
+          "media_key": "3_2117280429254356992",
+          "start": 4,
+          "url": "https://t.co/zqZoTe3MFO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117280475379093520",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2117280429254356992"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "本人！ https://t.co/zqZoTe3MFO"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2117280429254356992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWIXVSOXsAAodAM.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117280429254356992"
+          ]
+        },
+        "author_id": "2075312744417632256",
+        "conversation_id": "2117280475379093520",
+        "created_at": "2026-11-02T15:39:37.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T16:39:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117280475379093520"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zqZoTe3MFO",
+              "end": 27,
+              "expanded_url": "https://x.com/4ksti7/status/2117280475379093520/photo/1",
+              "media_key": "3_2117280429254356992",
+              "start": 4,
+              "url": "https://t.co/zqZoTe3MFO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117280475379093520",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117280429254356992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "本人！ https://t.co/zqZoTe3MFO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡 \nod完想听会摇滚乐",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2117280475379093520",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108436339100356608/Tg9b_RFC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 625,
+          "following_count": 466,
+          "like_count": 3311,
+          "listed_count": 0,
+          "media_count": 125,
+          "tweet_count": 654
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

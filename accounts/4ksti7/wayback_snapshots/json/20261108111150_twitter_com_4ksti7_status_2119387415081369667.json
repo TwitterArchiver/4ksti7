@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119386940516528128",
+        "3_2119386940520755200",
+        "3_2119386940449402880",
+        "3_2119386940520734721"
+      ]
+    },
+    "author_id": "2075312744417632256",
+    "conversation_id": "2119387415081369667",
+    "created_at": "2026-11-08T11:11:50.000Z",
+    "display_text_range": [
+      0,
+      135
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T12:11:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119387415081369667"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/3NoRB0nQjx",
+          "end": 159,
+          "expanded_url": "https://x.com/4ksti7/status/2119387415081369667/photo/1",
+          "media_key": "3_2119386940516528128",
+          "start": 136,
+          "url": "https://t.co/3NoRB0nQjx"
+        },
+        {
+          "display_url": "pic.x.com/3NoRB0nQjx",
+          "end": 159,
+          "expanded_url": "https://x.com/4ksti7/status/2119387415081369667/photo/1",
+          "media_key": "3_2119386940520755200",
+          "start": 136,
+          "url": "https://t.co/3NoRB0nQjx"
+        },
+        {
+          "display_url": "pic.x.com/3NoRB0nQjx",
+          "end": 159,
+          "expanded_url": "https://x.com/4ksti7/status/2119387415081369667/photo/1",
+          "media_key": "3_2119386940449402880",
+          "start": 136,
+          "url": "https://t.co/3NoRB0nQjx"
+        },
+        {
+          "display_url": "pic.x.com/3NoRB0nQjx",
+          "end": 159,
+          "expanded_url": "https://x.com/4ksti7/status/2119387415081369667/photo/1",
+          "media_key": "3_2119386940520734721",
+          "start": 136,
+          "url": "https://t.co/3NoRB0nQjx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119387415081369667",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119386940516528128"
+      },
+      {
+        "media_key": "3_2119386940520755200"
+      },
+      {
+        "media_key": "3_2119386940449402880"
+      },
+      {
+        "media_key": "3_2119386940520734721"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "太幸福了…我曾在两次自杀时一直在听lover‘s hell。没想到真的可以看到现在，…昨晚幸福的像做梦，甚至后面一起玩的时候听到了现场没有的campfireflies starts goodnight，黄泽森还说了这个的创作背景我的心情就是wdffffff啊啊啊啊啊啊啊 https://t.co/3NoRB0nQjx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119386940516528128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWmTMYMW8AADgVa.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2119386940520755200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWmTMYNXcAAfq2u.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119386940449402880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWmTMX8WsAAITJq.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2119386940520734721",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWmTMYNXIAErFUn.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119386940516528128",
+            "3_2119386940520755200",
+            "3_2119386940449402880",
+            "3_2119386940520734721"
+          ]
+        },
+        "author_id": "2075312744417632256",
+        "conversation_id": "2119387415081369667",
+        "created_at": "2026-11-08T11:11:50.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T12:11:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119387415081369667"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3NoRB0nQjx",
+              "end": 159,
+              "expanded_url": "https://x.com/4ksti7/status/2119387415081369667/photo/1",
+              "media_key": "3_2119386940516528128",
+              "start": 136,
+              "url": "https://t.co/3NoRB0nQjx"
+            },
+            {
+              "display_url": "pic.x.com/3NoRB0nQjx",
+              "end": 159,
+              "expanded_url": "https://x.com/4ksti7/status/2119387415081369667/photo/1",
+              "media_key": "3_2119386940520755200",
+              "start": 136,
+              "url": "https://t.co/3NoRB0nQjx"
+            },
+            {
+              "display_url": "pic.x.com/3NoRB0nQjx",
+              "end": 159,
+              "expanded_url": "https://x.com/4ksti7/status/2119387415081369667/photo/1",
+              "media_key": "3_2119386940449402880",
+              "start": 136,
+              "url": "https://t.co/3NoRB0nQjx"
+            },
+            {
+              "display_url": "pic.x.com/3NoRB0nQjx",
+              "end": 159,
+              "expanded_url": "https://x.com/4ksti7/status/2119387415081369667/photo/1",
+              "media_key": "3_2119386940520734721",
+              "start": 136,
+              "url": "https://t.co/3NoRB0nQjx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119387415081369667",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119386940516528128"
+          },
+          {
+            "media_key": "3_2119386940520755200"
+          },
+          {
+            "media_key": "3_2119386940449402880"
+          },
+          {
+            "media_key": "3_2119386940520734721"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "太幸福了…我曾在两次自杀时一直在听lover‘s hell。没想到真的可以看到现在，…昨晚幸福的像做梦，甚至后面一起玩的时候听到了现场没有的campfireflies starts goodnight，黄泽森还说了这个的创作背景我的心情就是wdffffff啊啊啊啊啊啊啊 https://t.co/3NoRB0nQjx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡 \nod完想听会摇滚乐",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2119387427307708781",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108436339100356608/Tg9b_RFC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 638,
+          "following_count": 480,
+          "like_count": 3412,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 674
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

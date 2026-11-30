@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075312744417632256",
+    "conversation_id": "2112216949371670943",
+    "created_at": "2026-10-20T17:10:34.000Z",
+    "display_text_range": [
+      17,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T18:10:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112592321770557489"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1861461333847482371",
+          "start": 0,
+          "username": "TiMBT9HkZg68975"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112592321770557489",
+    "in_reply_to_user_id": "1861461333847482371",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112445633416335544",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TiMBT9HkZg68975 音乐太棒了…😭🥺"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075312744417632256",
+        "conversation_id": "2112216949371670943",
+        "created_at": "2026-10-20T17:10:34.000Z",
+        "display_text_range": [
+          17,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T18:10:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112592321770557489"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1861461333847482371",
+              "start": 0,
+              "username": "TiMBT9HkZg68975"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112592321770557489",
+        "in_reply_to_user_id": "1861461333847482371",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112445633416335544",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TiMBT9HkZg68975 音乐太棒了…😭🥺"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1861461333847482371",
+        "conversation_id": "2112216949371670943",
+        "created_at": "2026-10-20T07:27:41.000Z",
+        "display_text_range": [
+          8,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T08:27:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112445633416335544"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2075312744417632256",
+              "start": 0,
+              "username": "4ksti7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112445633416335544",
+        "in_reply_to_user_id": "2075312744417632256",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 21,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112216949371670943",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@4ksti7 我可以当你的朋友吗，我也喜欢音乐，音乐就是我的生命呀，而且我感觉我和你的品味有点相似，"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2112592321770557489",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108436339100356608/Tg9b_RFC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 593,
+          "following_count": 449,
+          "like_count": 3161,
+          "listed_count": 0,
+          "media_count": 117,
+          "tweet_count": 623
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-26T17:26:09.000Z",
+        "description": "十月鸟｜10年诞生｜生理男｜双性恋｜双向情感障碍，重度焦虑症｜爵士 摇滚 热爱音乐｜欢迎互fo 欢迎所有人骚扰我",
+        "id": "1861461333847482371",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112445633416335544",
+        "name": "October bird",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1997680303129939968/O726eACZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 45,
+          "following_count": 91,
+          "like_count": 81,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 167
+        },
+        "url": "",
+        "username": "TiMBT9HkZg68975",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

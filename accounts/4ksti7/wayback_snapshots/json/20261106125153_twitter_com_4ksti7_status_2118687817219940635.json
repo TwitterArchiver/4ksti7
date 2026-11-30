@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075312744417632256",
+    "conversation_id": "2118609855355466122",
+    "created_at": "2026-11-06T12:51:53.000Z",
+    "display_text_range": [
+      12,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T13:51:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118687817219940635"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1395060232905232385",
+          "start": 0,
+          "username": "_angeloids"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118687817219940635",
+    "in_reply_to_user_id": "1395060232905232385",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118622189859832117",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_angeloids 宝宝可以私联我！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075312744417632256",
+        "conversation_id": "2118609855355466122",
+        "created_at": "2026-11-06T12:51:53.000Z",
+        "display_text_range": [
+          12,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T13:51:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118687817219940635"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1395060232905232385",
+              "start": 0,
+              "username": "_angeloids"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118687817219940635",
+        "in_reply_to_user_id": "1395060232905232385",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118622189859832117",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_angeloids 宝宝可以私联我！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1395060232905232385",
+        "conversation_id": "2118609855355466122",
+        "created_at": "2026-11-06T08:31:06.000Z",
+        "display_text_range": [
+          8,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T09:31:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118622189859832117"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2075312744417632256",
+              "start": 0,
+              "username": "4ksti7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118622189859832117",
+        "in_reply_to_user_id": "2075312744417632256",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 25,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118609855355466122",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@4ksti7 我去很萌呀我想约"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡 \nod完想听会摇滚乐",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2118687817219940635",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108436339100356608/Tg9b_RFC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 629,
+          "following_count": 476,
+          "like_count": 3380,
+          "listed_count": 0,
+          "media_count": 129,
+          "tweet_count": 668
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-19T16:54:27.000Z",
+        "description": "星海ホシデス 🇨🇳 中文/日本語/English 04 （成人済）INFP-T 日常と絵 \n絵垢→@angeloids404 病み垢→@_angeloids1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 62,
+                "start": 49,
+                "username": "angeloids404"
+              },
+              {
+                "end": 79,
+                "start": 67,
+                "username": "_angeloids1"
+              }
+            ]
+          }
+        },
+        "id": "1395060232905232385",
+        "is_identity_verified": false,
+        "location": "星たちの国",
+        "most_recent_tweet_id": "2118633677597077534",
+        "name": "ホシの処方箋໒꒱· ﾟ",
+        "pinned_tweet_id": "2114769556170506607",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1395060232905232385/1791567130",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116579710121762816/RBcNLqE4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 152,
+          "following_count": 732,
+          "like_count": 6126,
+          "listed_count": 1,
+          "media_count": 905,
+          "tweet_count": 3823
+        },
+        "url": "",
+        "username": "_angeloids",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

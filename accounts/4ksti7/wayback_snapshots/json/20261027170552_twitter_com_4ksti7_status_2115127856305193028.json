@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075312744417632256",
+    "conversation_id": "2115046334051078631",
+    "created_at": "2026-10-27T17:05:52.000Z",
+    "display_text_range": [
+      23,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T18:05:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115127856305193028"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2044813899816402944",
+          "start": 0,
+          "username": "gzgzgzgzds"
+        },
+        {
+          "end": 22,
+          "id": "2078562093372977152",
+          "start": 12,
+          "username": "Qiuhuiiv3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115127856305193028",
+    "in_reply_to_user_id": "2044813899816402944",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115046334051078631",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gzgzgzgzds @Qiuhuiiv3 啊啊啊啊啊啊啊啊啊啊啊"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1399,
+        "media_key": "3_2115046325968613376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVonbW7asAASPTS.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075312744417632256",
+        "conversation_id": "2115046334051078631",
+        "created_at": "2026-10-27T17:05:52.000Z",
+        "display_text_range": [
+          23,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T18:05:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115127856305193028"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2044813899816402944",
+              "start": 0,
+              "username": "gzgzgzgzds"
+            },
+            {
+              "end": 22,
+              "id": "2078562093372977152",
+              "start": 12,
+              "username": "Qiuhuiiv3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115127856305193028",
+        "in_reply_to_user_id": "2044813899816402944",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115046334051078631",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gzgzgzgzds @Qiuhuiiv3 啊啊啊啊啊啊啊啊啊啊啊"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115046325968613376"
+          ]
+        },
+        "author_id": "2044813899816402944",
+        "conversation_id": "2115046334051078631",
+        "created_at": "2026-10-27T11:41:56.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T12:41:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115046334051078631"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9Z6flJz2PS",
+              "end": 36,
+              "expanded_url": "https://x.com/gzgzgzgzds/status/2115046334051078631/photo/1",
+              "media_key": "3_2115046325968613376",
+              "start": 13,
+              "url": "https://t.co/9Z6flJz2PS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115046334051078631",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115046325968613376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 577,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "我是真想要这个，哈哈哈哈 https://t.co/9Z6flJz2PS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2115127856305193028",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108436339100356608/Tg9b_RFC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 602,
+          "following_count": 455,
+          "like_count": 3210,
+          "listed_count": 0,
+          "media_count": 120,
+          "tweet_count": 642
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-16T16:23:25.000Z",
+        "description": "世界上的音乐是听不完的\n\nhttps://t.co/edXlGiJ0Ke",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gzgzgzgzds",
+                "end": 36,
+                "expanded_url": "https://ngl.link/gzgzgzgzds",
+                "start": 13,
+                "url": "https://t.co/edXlGiJ0Ke"
+              }
+            ]
+          }
+        },
+        "id": "2044813899816402944",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115113987478368412",
+        "name": "p2p",
+        "pinned_tweet_id": "2082504334823305655",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2044813899816402944/1791042587",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106410957799145472/1ksyJ1wa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 203,
+          "following_count": 425,
+          "like_count": 4370,
+          "listed_count": 3,
+          "media_count": 213,
+          "tweet_count": 1360
+        },
+        "url": "",
+        "username": "gzgzgzgzds",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-18T19:29:23.000Z",
+        "description": "我是秋迴 任何群体友好\n我喜欢工作",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qiuhuiiv3",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qiuhuiiv3",
+                "start": 0,
+                "url": "https://t.co/axBQg8IoKa"
+              }
+            ]
+          }
+        },
+        "id": "2078562093372977152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115112396498911253",
+        "name": "Peepes",
+        "pinned_tweet_id": "2087826442113413134",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2078562093372977152/1792681144",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114364147894755328/VRvMQ4MV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 88,
+          "following_count": 58,
+          "like_count": 1539,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 402
+        },
+        "url": "https://t.co/axBQg8IoKa",
+        "username": "Qiuhuiiv3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

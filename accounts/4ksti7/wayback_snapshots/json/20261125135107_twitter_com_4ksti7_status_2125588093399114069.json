@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075312744417632256",
+    "conversation_id": "2125587168727105683",
+    "created_at": "2026-11-25T13:51:07.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T14:51:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125588093399114069"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2125588093399114069",
+    "in_reply_to_user_id": "2075312744417632256",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125587168727105683",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "都怪哥伦比亚可乐，笑死。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1177,
+        "media_key": "3_2125587150997778432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-aQIJbcAAWcmS.jpg",
+        "width": 1170
+      },
+      {
+        "height": 1929,
+        "media_key": "3_2125587150985211904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-aQIGbsAAij0N.jpg",
+        "width": 1170
+      },
+      {
+        "height": 1446,
+        "media_key": "3_2125587150955765760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-aQH_aYAABCJw.jpg",
+        "width": 1926
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2125587150972555264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-aQIDakAAqit9.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075312744417632256",
+        "conversation_id": "2125587168727105683",
+        "created_at": "2026-11-25T13:51:07.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T14:51:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125588093399114069"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125588093399114069",
+        "in_reply_to_user_id": "2075312744417632256",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125587168727105683",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "都怪哥伦比亚可乐，笑死。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125587150997778432",
+            "3_2125587150985211904",
+            "3_2125587150955765760",
+            "3_2125587150972555264"
+          ]
+        },
+        "author_id": "2075312744417632256",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125587168727105683",
+        "created_at": "2026-11-25T13:47:27.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T14:47:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125587168727105683"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zEXF3R0yp0",
+              "end": 114,
+              "expanded_url": "https://x.com/4ksti7/status/2125587168727105683/photo/1",
+              "media_key": "3_2125587150997778432",
+              "start": 91,
+              "url": "https://t.co/zEXF3R0yp0"
+            },
+            {
+              "display_url": "pic.x.com/zEXF3R0yp0",
+              "end": 114,
+              "expanded_url": "https://x.com/4ksti7/status/2125587168727105683/photo/2",
+              "media_key": "3_2125587150985211904",
+              "start": 91,
+              "url": "https://t.co/zEXF3R0yp0"
+            },
+            {
+              "display_url": "pic.x.com/zEXF3R0yp0",
+              "end": 114,
+              "expanded_url": "https://x.com/4ksti7/status/2125587168727105683/photo/3",
+              "media_key": "3_2125587150955765760",
+              "start": 91,
+              "url": "https://t.co/zEXF3R0yp0"
+            },
+            {
+              "display_url": "pic.x.com/zEXF3R0yp0",
+              "end": 114,
+              "expanded_url": "https://x.com/4ksti7/status/2125587168727105683/photo/4",
+              "media_key": "3_2125587150972555264",
+              "start": 91,
+              "url": "https://t.co/zEXF3R0yp0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125587168727105683",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125587150997778432"
+          },
+          {
+            "media_key": "3_2125587150985211904"
+          },
+          {
+            "media_key": "3_2125587150955765760"
+          },
+          {
+            "media_key": "3_2125587150972555264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我要笑死了，我和朋友在天台喷哥伦比亚的可乐的歌词被人举报了，说像邪教，然后我朋友导员找他要参考文献狡辩，然后她导员居然知道哥伦比亚可乐，我尼玛，我本来以为处分还有点难受，现在释怀了 https://t.co/zEXF3R0yp0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡 \n因为od我的脑子不太好\nUWU可以给推好听的摇滚乐\nhide/の子",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2125588093399114069",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124194820650635264/_Zq8itin_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 779,
+          "following_count": 573,
+          "like_count": 4273,
+          "listed_count": 0,
+          "media_count": 137,
+          "tweet_count": 711
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

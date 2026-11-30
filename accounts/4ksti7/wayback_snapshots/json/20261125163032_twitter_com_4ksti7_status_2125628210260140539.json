@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075312744417632256",
+    "conversation_id": "2125587168727105683",
+    "created_at": "2026-11-25T16:30:32.000Z",
+    "display_text_range": [
+      11,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T17:30:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125628210260140539"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1747227773096112129",
+          "start": 0,
+          "username": "hselc_333"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125628210260140539",
+    "in_reply_to_user_id": "1747227773096112129",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125611892253286814",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hselc_333 尊师，拜拜"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075312744417632256",
+        "conversation_id": "2125587168727105683",
+        "created_at": "2026-11-25T16:30:32.000Z",
+        "display_text_range": [
+          11,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T17:30:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125628210260140539"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1747227773096112129",
+              "start": 0,
+              "username": "hselc_333"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125628210260140539",
+        "in_reply_to_user_id": "1747227773096112129",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125611892253286814",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hselc_333 尊师，拜拜"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1747227773096112129",
+        "conversation_id": "2125587168727105683",
+        "created_at": "2026-11-25T15:25:41.000Z",
+        "display_text_range": [
+          8,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T16:25:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125611892253286814"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2075312744417632256",
+              "start": 0,
+              "username": "4ksti7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125611892253286814",
+        "in_reply_to_user_id": "2075312744417632256",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125587168727105683",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@4ksti7 我是真邪教"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡 \n因为od我的脑子不太好\nUWU可以给推好听的摇滚乐\nhide/の子",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2125628210260140539",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124194820650635264/_Zq8itin_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 781,
+          "following_count": 572,
+          "like_count": 4274,
+          "listed_count": 0,
+          "media_count": 138,
+          "tweet_count": 714
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-16T12:02:36.000Z",
+        "description": "生命将继续，事件将展开，精神冲突将得到解决，而我不会参与。我不指望任何东西，无论是思想的，还是肉体的。对我来说，存在永久的痛苦与黑暗，灵魂的黑夜，而我没有声音，我无法叫喊。",
+        "id": "1747227773096112129",
+        "is_identity_verified": false,
+        "location": "空行净土",
+        "most_recent_tweet_id": "2125612229106303343",
+        "name": "𣎴可能性☸️वज्रपाणि",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1747227773096112129/1776257924",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070497885322346496/baoQJ3_u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 109,
+          "following_count": 747,
+          "like_count": 18605,
+          "listed_count": 0,
+          "media_count": 100,
+          "tweet_count": 1196
+        },
+        "url": "",
+        "username": "hselc_333",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

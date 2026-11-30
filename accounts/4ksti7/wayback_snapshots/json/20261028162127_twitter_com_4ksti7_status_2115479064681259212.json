@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075312744417632256",
+    "conversation_id": "2115292141165617188",
+    "created_at": "2026-10-28T16:21:27.000Z",
+    "display_text_range": [
+      9,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T17:21:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115479064681259212"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1408402585627750405",
+          "start": 0,
+          "username": "nhan_kc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115479064681259212",
+    "in_reply_to_user_id": "1408402585627750405",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115292141165617188",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nhan_kc 根本我"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075312744417632256",
+        "conversation_id": "2115292141165617188",
+        "created_at": "2026-10-28T16:21:27.000Z",
+        "display_text_range": [
+          9,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T17:21:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115479064681259212"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1408402585627750405",
+              "start": 0,
+              "username": "nhan_kc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115479064681259212",
+        "in_reply_to_user_id": "1408402585627750405",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115292141165617188",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nhan_kc 根本我"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1408402585627750405",
+        "conversation_id": "2115292141165617188",
+        "created_at": "2026-10-28T03:58:41.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T04:58:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115292141165617188"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115292141165617188",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 72,
+          "impression_count": 148865,
+          "like_count": 2323,
+          "quote_count": 7,
+          "reply_count": 237,
+          "retweet_count": 100
+        },
+        "reply_settings": "everyone",
+        "text": "我弄死那些拍片的，天天对着女演员的胸和逼拍，导致我对男性的生殖器一点欲望都没有，一看到女人的胸和逼就开始流水。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡 \nod完想听会摇滚乐",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2115479064681259212",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108436339100356608/Tg9b_RFC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 610,
+          "following_count": 462,
+          "like_count": 3245,
+          "listed_count": 0,
+          "media_count": 120,
+          "tweet_count": 644
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-25T12:33:27.000Z",
+        "description": "慢热，期待温柔，套路和画饼勿扰",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/dsgghsdsd",
+                "end": 23,
+                "expanded_url": "http://t.me/dsgghsdsd",
+                "start": 0,
+                "url": "https://t.co/gVGTDuUPHJ"
+              }
+            ]
+          }
+        },
+        "id": "1408402585627750405",
+        "is_identity_verified": false,
+        "location": "后花园➜",
+        "most_recent_tweet_id": "2115292141165617188",
+        "name": "冷掉的拿铁",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113203012667932672/EJmZ0H7f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54,
+          "following_count": 5,
+          "like_count": 4,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 9
+        },
+        "url": "https://t.co/gVGTDuUPHJ",
+        "username": "nhan_kc",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

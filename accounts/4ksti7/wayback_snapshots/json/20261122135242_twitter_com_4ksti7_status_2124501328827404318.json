@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075312744417632256",
+    "conversation_id": "2124441742275674339",
+    "created_at": "2026-11-22T13:52:42.000Z",
+    "display_text_range": [
+      12,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T14:52:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124501328827404318"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1820269678826291200",
+          "start": 0,
+          "username": "pttuze0707"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124501328827404318",
+    "in_reply_to_user_id": "1820269678826291200",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124441742275674339",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@pttuze0707 太绅士了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075312744417632256",
+        "conversation_id": "2124441742275674339",
+        "created_at": "2026-11-22T13:52:42.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T14:52:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124501328827404318"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1820269678826291200",
+              "start": 0,
+              "username": "pttuze0707"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124501328827404318",
+        "in_reply_to_user_id": "1820269678826291200",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124441742275674339",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pttuze0707 太绅士了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1820269678826291200",
+        "conversation_id": "2124441742275674339",
+        "created_at": "2026-11-22T09:55:56.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T10:55:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124441742275674339"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124441742275674339",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 323,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我朋友说大岛亮介很绅士一张脸"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡 \n因为od我的脑子不太好\nUWU可以给推好听的摇滚乐",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2124501328827404318",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124194820650635264/_Zq8itin_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 697,
+          "following_count": 543,
+          "like_count": 4056,
+          "listed_count": 0,
+          "media_count": 125,
+          "tweet_count": 655
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-05T01:24:56.000Z",
+        "description": "すべての日本語内容は翻訳器を使用しています",
+        "id": "1820269678826291200",
+        "is_identity_verified": false,
+        "location": "૮₍˶ᵔᵕᵔ˶₎ა",
+        "most_recent_tweet_id": "2124488777959956780",
+        "name": "ptt",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1820269678826291200/1786680024",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123048732400955393/gILX-ttY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 57,
+          "following_count": 107,
+          "like_count": 3537,
+          "listed_count": 0,
+          "media_count": 92,
+          "tweet_count": 1813
+        },
+        "url": "",
+        "username": "pttuze0707",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

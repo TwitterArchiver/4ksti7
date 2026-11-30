@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075312744417632256",
+    "conversation_id": "2125795934768677085",
+    "created_at": "2026-11-26T09:35:58.000Z",
+    "display_text_range": [
+      7,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T10:35:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125886271293911200"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2035361250541195264",
+          "start": 0,
+          "username": "q45g3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125886271293911200",
+    "in_reply_to_user_id": "2035361250541195264",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125795934768677085",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@q45g3 我好难受啊为什么小狗也在劝架"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 65944,
+        "height": 464,
+        "media_key": "13_2125795652676546560",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125795652676546560/img/DtdV5miuYv-GWpGb.jpg",
+        "public_metrics": {
+          "view_count": 836840
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125795652676546560/vid/avc1/492x270/RUVfj2FDOmtrLnvg.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125795652676546560/vid/avc1/848x464/QkHWadVjmWyw4DAc.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125795652676546560/pl/A0nfLa4qENOL82pV.m3u8?tag=14"
+          }
+        ],
+        "width": 848
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075312744417632256",
+        "conversation_id": "2125795934768677085",
+        "created_at": "2026-11-26T09:35:58.000Z",
+        "display_text_range": [
+          7,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T10:35:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125886271293911200"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2035361250541195264",
+              "start": 0,
+              "username": "q45g3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125886271293911200",
+        "in_reply_to_user_id": "2035361250541195264",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125795934768677085",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@q45g3 我好难受啊为什么小狗也在劝架"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125795652676546560"
+          ]
+        },
+        "author_id": "2035361250541195264",
+        "conversation_id": "2125795934768677085",
+        "created_at": "2026-11-26T03:37:00.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T04:37:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125795934768677085"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uwekwnLi4i",
+              "end": 40,
+              "expanded_url": "https://x.com/q45g3/status/2125795934768677085/video/1",
+              "media_key": "13_2125795652676546560",
+              "start": 17,
+              "url": "https://t.co/uwekwnLi4i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125795934768677085",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2125795652676546560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3203,
+          "impression_count": 1755639,
+          "like_count": 5945,
+          "quote_count": 61,
+          "reply_count": 96,
+          "retweet_count": 180
+        },
+        "reply_settings": "everyone",
+        "text": "精神小妹打架就是好看，奶子挺翘的 https://t.co/uwekwnLi4i"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡 \n因为od我的脑子不太好\nUWU可以给推好听的摇滚乐\nhide/の子",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2125886271293911200",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124194820650635264/_Zq8itin_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 784,
+          "following_count": 576,
+          "like_count": 4441,
+          "listed_count": 0,
+          "media_count": 139,
+          "tweet_count": 724
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-21T14:22:02.000Z",
+        "description": "【 #每日交友｜#每日大赛｜#每日精选】 希望大家能在X上开心快乐的冲浪·每晚一定要大头控制小头！不要上当受骗🔥⠀",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 7,
+                "start": 2,
+                "tag": "每日交友"
+              },
+              {
+                "end": 13,
+                "start": 8,
+                "tag": "每日大赛"
+              },
+              {
+                "end": 19,
+                "start": 14,
+                "tag": "每日精选"
+              }
+            ]
+          }
+        },
+        "id": "2035361250541195264",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125851980119834780",
+        "name": "柠檬",
+        "pinned_tweet_id": "2123586093367087415",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035361250541195264/1794782571",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122098025271341056/jpLnCoHz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5675,
+          "following_count": 4768,
+          "like_count": 2163,
+          "listed_count": 1,
+          "media_count": 28,
+          "tweet_count": 2373
+        },
+        "url": "",
+        "username": "q45g3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

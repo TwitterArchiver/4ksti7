@@ -1,0 +1,872 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123300570383429632",
+        "3_2123300570370863104",
+        "3_2123300570379292672",
+        "3_2123300570374995968",
+        "3_2123300570446356482",
+        "3_2123300570375012352",
+        "3_2123300570396082176",
+        "3_2123300570408554496",
+        "3_2123300570404372480",
+        "3_2123300571054555136",
+        "3_2123300570400223233",
+        "3_2123300571067068416"
+      ],
+      "media_source_tweet_id": [
+        "2123300598694978022",
+        "2123300598694978022",
+        "2123300598694978022",
+        "2123300598694978022",
+        "2123300598694978022",
+        "2123300598694978022",
+        "2123300598694978022",
+        "2123300598694978022",
+        "2123300598694978022",
+        "2123300598694978022",
+        "2123300598694978022",
+        "2123300598694978022"
+      ]
+    },
+    "author_id": "2075312744417632256",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2123319944339419288",
+    "created_at": "2026-11-19T07:38:18.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T08:38:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123319944339419288"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1942973643962634240",
+          "start": 3,
+          "username": "whywhymemee"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2MpTXBT5gI",
+          "end": 43,
+          "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/1",
+          "media_key": "3_2123300570383429632",
+          "start": 20,
+          "url": "https://t.co/2MpTXBT5gI"
+        },
+        {
+          "display_url": "pic.x.com/2MpTXBT5gI",
+          "end": 43,
+          "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/2",
+          "media_key": "3_2123300570370863104",
+          "start": 20,
+          "url": "https://t.co/2MpTXBT5gI"
+        },
+        {
+          "display_url": "pic.x.com/2MpTXBT5gI",
+          "end": 43,
+          "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/3",
+          "media_key": "3_2123300570379292672",
+          "start": 20,
+          "url": "https://t.co/2MpTXBT5gI"
+        },
+        {
+          "display_url": "pic.x.com/2MpTXBT5gI",
+          "end": 43,
+          "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/4",
+          "media_key": "3_2123300570374995968",
+          "start": 20,
+          "url": "https://t.co/2MpTXBT5gI"
+        },
+        {
+          "display_url": "pic.x.com/2MpTXBT5gI",
+          "end": 43,
+          "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/5",
+          "media_key": "3_2123300570446356482",
+          "start": 20,
+          "url": "https://t.co/2MpTXBT5gI"
+        },
+        {
+          "display_url": "pic.x.com/2MpTXBT5gI",
+          "end": 43,
+          "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/6",
+          "media_key": "3_2123300570375012352",
+          "start": 20,
+          "url": "https://t.co/2MpTXBT5gI"
+        },
+        {
+          "display_url": "pic.x.com/2MpTXBT5gI",
+          "end": 43,
+          "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/7",
+          "media_key": "3_2123300570396082176",
+          "start": 20,
+          "url": "https://t.co/2MpTXBT5gI"
+        },
+        {
+          "display_url": "pic.x.com/2MpTXBT5gI",
+          "end": 43,
+          "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/8",
+          "media_key": "3_2123300570408554496",
+          "start": 20,
+          "url": "https://t.co/2MpTXBT5gI"
+        },
+        {
+          "display_url": "pic.x.com/2MpTXBT5gI",
+          "end": 43,
+          "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/9",
+          "media_key": "3_2123300570404372480",
+          "start": 20,
+          "url": "https://t.co/2MpTXBT5gI"
+        },
+        {
+          "display_url": "pic.x.com/2MpTXBT5gI",
+          "end": 43,
+          "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/10",
+          "media_key": "3_2123300571054555136",
+          "start": 20,
+          "url": "https://t.co/2MpTXBT5gI"
+        },
+        {
+          "display_url": "pic.x.com/2MpTXBT5gI",
+          "end": 43,
+          "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/11",
+          "media_key": "3_2123300570400223233",
+          "start": 20,
+          "url": "https://t.co/2MpTXBT5gI"
+        },
+        {
+          "display_url": "pic.x.com/2MpTXBT5gI",
+          "end": 43,
+          "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/12",
+          "media_key": "3_2123300571067068416",
+          "start": 20,
+          "url": "https://t.co/2MpTXBT5gI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123319944339419288",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123300570383429632"
+      },
+      {
+        "media_key": "3_2123300570370863104"
+      },
+      {
+        "media_key": "3_2123300570379292672"
+      },
+      {
+        "media_key": "3_2123300570374995968"
+      },
+      {
+        "media_key": "3_2123300570446356482"
+      },
+      {
+        "media_key": "3_2123300570375012352"
+      },
+      {
+        "media_key": "3_2123300570396082176"
+      },
+      {
+        "media_key": "3_2123300570408554496"
+      },
+      {
+        "media_key": "3_2123300570404372480"
+      },
+      {
+        "media_key": "3_2123300571054555136"
+      },
+      {
+        "media_key": "3_2123300570400223233"
+      },
+      {
+        "media_key": "3_2123300571067068416"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123300598694978022",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @whywhymemee: 兒童 https://t.co/2MpTXBT5gI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2123300570383429632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXd6nnkWsAAH1ze.jpg",
+        "width": 1600
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2123300570370863104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXd6nnhW8AAXRo3.jpg",
+        "width": 1600
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2123300570379292672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXd6nnjXkAAgZU7.jpg",
+        "width": 1600
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2123300570374995968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXd6nniWAAABYCq.jpg",
+        "width": 1600
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2123300570446356482",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXd6nnzW4AI9cEs.jpg",
+        "width": 1600
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2123300570375012352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXd6nniWQAAs-nR.jpg",
+        "width": 1600
+      },
+      {
+        "height": 827,
+        "media_key": "3_2123300570396082176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXd6nnnXwAACO8N.jpg",
+        "width": 1103
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2123300570408554496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXd6nnqWEAAiHYC.jpg",
+        "width": 1600
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2123300570404372480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXd6nnpWQAAiWO0.jpg",
+        "width": 1600
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2123300571054555136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXd6nqEXQAAd1BB.jpg",
+        "width": 1600
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2123300570400223233",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXd6nnoW8AENfFq.jpg",
+        "width": 1600
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2123300571067068416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXd6nqHWMAAG4U1.jpg",
+        "width": 1600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123300570383429632",
+            "3_2123300570370863104",
+            "3_2123300570379292672",
+            "3_2123300570374995968",
+            "3_2123300570446356482",
+            "3_2123300570375012352",
+            "3_2123300570396082176",
+            "3_2123300570408554496",
+            "3_2123300570404372480",
+            "3_2123300571054555136",
+            "3_2123300570400223233",
+            "3_2123300571067068416"
+          ],
+          "media_source_tweet_id": [
+            "2123300598694978022",
+            "2123300598694978022",
+            "2123300598694978022",
+            "2123300598694978022",
+            "2123300598694978022",
+            "2123300598694978022",
+            "2123300598694978022",
+            "2123300598694978022",
+            "2123300598694978022",
+            "2123300598694978022",
+            "2123300598694978022",
+            "2123300598694978022"
+          ]
+        },
+        "author_id": "2075312744417632256",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123319944339419288",
+        "created_at": "2026-11-19T07:38:18.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T08:38:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123319944339419288"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1942973643962634240",
+              "start": 3,
+              "username": "whywhymemee"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 43,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/1",
+              "media_key": "3_2123300570383429632",
+              "start": 20,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 43,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/2",
+              "media_key": "3_2123300570370863104",
+              "start": 20,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 43,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/3",
+              "media_key": "3_2123300570379292672",
+              "start": 20,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 43,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/4",
+              "media_key": "3_2123300570374995968",
+              "start": 20,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 43,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/5",
+              "media_key": "3_2123300570446356482",
+              "start": 20,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 43,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/6",
+              "media_key": "3_2123300570375012352",
+              "start": 20,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 43,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/7",
+              "media_key": "3_2123300570396082176",
+              "start": 20,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 43,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/8",
+              "media_key": "3_2123300570408554496",
+              "start": 20,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 43,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/9",
+              "media_key": "3_2123300570404372480",
+              "start": 20,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 43,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/10",
+              "media_key": "3_2123300571054555136",
+              "start": 20,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 43,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/11",
+              "media_key": "3_2123300570400223233",
+              "start": 20,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 43,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/12",
+              "media_key": "3_2123300571067068416",
+              "start": 20,
+              "url": "https://t.co/2MpTXBT5gI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123319944339419288",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123300570383429632"
+          },
+          {
+            "media_key": "3_2123300570370863104"
+          },
+          {
+            "media_key": "3_2123300570379292672"
+          },
+          {
+            "media_key": "3_2123300570374995968"
+          },
+          {
+            "media_key": "3_2123300570446356482"
+          },
+          {
+            "media_key": "3_2123300570375012352"
+          },
+          {
+            "media_key": "3_2123300570396082176"
+          },
+          {
+            "media_key": "3_2123300570408554496"
+          },
+          {
+            "media_key": "3_2123300570404372480"
+          },
+          {
+            "media_key": "3_2123300571054555136"
+          },
+          {
+            "media_key": "3_2123300570400223233"
+          },
+          {
+            "media_key": "3_2123300571067068416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123300598694978022",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @whywhymemee: 兒童 https://t.co/2MpTXBT5gI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123300570383429632",
+            "3_2123300570370863104",
+            "3_2123300570379292672",
+            "3_2123300570374995968",
+            "3_2123300570446356482",
+            "3_2123300570375012352",
+            "3_2123300570396082176",
+            "3_2123300570408554496",
+            "3_2123300570404372480",
+            "3_2123300571054555136",
+            "3_2123300570400223233",
+            "3_2123300571067068416"
+          ]
+        },
+        "author_id": "1942973643962634240",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123300598694978022",
+        "created_at": "2026-11-19T06:21:26.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T07:21:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123300598694978022"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 26,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/1",
+              "media_key": "3_2123300570383429632",
+              "start": 3,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 26,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/2",
+              "media_key": "3_2123300570370863104",
+              "start": 3,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 26,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/3",
+              "media_key": "3_2123300570379292672",
+              "start": 3,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 26,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/4",
+              "media_key": "3_2123300570374995968",
+              "start": 3,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 26,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/5",
+              "media_key": "3_2123300570446356482",
+              "start": 3,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 26,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/6",
+              "media_key": "3_2123300570375012352",
+              "start": 3,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 26,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/7",
+              "media_key": "3_2123300570396082176",
+              "start": 3,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 26,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/8",
+              "media_key": "3_2123300570408554496",
+              "start": 3,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 26,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/9",
+              "media_key": "3_2123300570404372480",
+              "start": 3,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 26,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/10",
+              "media_key": "3_2123300571054555136",
+              "start": 3,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 26,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/11",
+              "media_key": "3_2123300570400223233",
+              "start": 3,
+              "url": "https://t.co/2MpTXBT5gI"
+            },
+            {
+              "display_url": "pic.x.com/2MpTXBT5gI",
+              "end": 26,
+              "expanded_url": "https://x.com/whywhymemee/status/2123300598694978022/photo/12",
+              "media_key": "3_2123300571067068416",
+              "start": 3,
+              "url": "https://t.co/2MpTXBT5gI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123300598694978022",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123300570383429632"
+          },
+          {
+            "media_key": "3_2123300570370863104"
+          },
+          {
+            "media_key": "3_2123300570379292672"
+          },
+          {
+            "media_key": "3_2123300570374995968"
+          },
+          {
+            "media_key": "3_2123300570446356482"
+          },
+          {
+            "media_key": "3_2123300570375012352"
+          },
+          {
+            "media_key": "3_2123300570396082176"
+          },
+          {
+            "media_key": "3_2123300570408554496"
+          },
+          {
+            "media_key": "3_2123300570404372480"
+          },
+          {
+            "media_key": "3_2123300571054555136"
+          },
+          {
+            "media_key": "3_2123300570400223233"
+          },
+          {
+            "media_key": "3_2123300571067068416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 130,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "兒童 https://t.co/2MpTXBT5gI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡 \nod完想听会摇滚乐",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2123319944339419288",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108436339100356608/Tg9b_RFC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 670,
+          "following_count": 519,
+          "like_count": 3840,
+          "listed_count": 0,
+          "media_count": 145,
+          "tweet_count": 709
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-09T15:46:39.000Z",
+        "description": "幸せだったのだろう\n：D\n@sisanlovehs",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 13,
+                "username": "sisanlovehs"
+              }
+            ]
+          }
+        },
+        "id": "1942973643962634240",
+        "is_identity_verified": false,
+        "location": "家里",
+        "most_recent_tweet_id": "2123310432127758462",
+        "name": "四",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1942973643962634240/1790651257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075949529384509440/QDd0sZvT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 164,
+          "following_count": 98,
+          "like_count": 3344,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 86
+        },
+        "url": "",
+        "username": "whywhymemee",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

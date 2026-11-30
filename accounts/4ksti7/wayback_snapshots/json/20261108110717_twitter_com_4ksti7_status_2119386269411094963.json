@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2075312744417632256",
+    "conversation_id": "2118609855355466122",
+    "created_at": "2026-11-08T11:07:17.000Z",
+    "display_text_range": [
+      11,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T12:07:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119386269411094963"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1939189357966958592",
+          "start": 0,
+          "username": "Yeeiaan_n"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119386269411094963",
+    "in_reply_to_user_id": "1939189357966958592",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119304365844627539",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yeeiaan_n 好呀！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075312744417632256",
+        "conversation_id": "2118609855355466122",
+        "created_at": "2026-11-08T11:07:17.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T12:07:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119386269411094963"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1939189357966958592",
+              "start": 0,
+              "username": "Yeeiaan_n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119386269411094963",
+        "in_reply_to_user_id": "1939189357966958592",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119304365844627539",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yeeiaan_n 好呀！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1939189357966958592",
+        "conversation_id": "2118609855355466122",
+        "created_at": "2026-11-08T05:41:50.000Z",
+        "display_text_range": [
+          8,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T06:41:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119304365844627539"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2075312744417632256",
+              "start": 0,
+              "username": "4ksti7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119304365844627539",
+        "in_reply_to_user_id": "2075312744417632256",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118609855355466122",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@4ksti7 宝宝你等我把OC设计完了来找你约好不好呀🥺❤️"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T20:16:38.000Z",
+        "description": "我是一凡 \nod完想听会摇滚乐",
+        "id": "2075312744417632256",
+        "is_identity_verified": false,
+        "location": "初中",
+        "most_recent_tweet_id": "2119386269411094963",
+        "name": "红发少年口口事件2.0",
+        "pinned_tweet_id": "2075565399530491957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075312744417632256/1785159670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108436339100356608/Tg9b_RFC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 638,
+          "following_count": 479,
+          "like_count": 3407,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 670
+        },
+        "url": "",
+        "username": "4ksti7",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T05:09:15.000Z",
+        "description": "天蝎 enfp\n｜我喜欢碎碎念｜欢迎找我玩^ω^",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yee48885",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yee48885",
+                "start": 0,
+                "url": "https://t.co/bx2sfnWIvm"
+              }
+            ]
+          }
+        },
+        "id": "1939189357966958592",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119339159437644270",
+        "name": "氧化钙",
+        "pinned_tweet_id": "2106273761309896800",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939189357966958592/1790250697",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105628298940485632/PAQI1TEO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 184,
+          "following_count": 44,
+          "like_count": 10535,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 979
+        },
+        "url": "https://t.co/bx2sfnWIvm",
+        "username": "Yeeiaan_n",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
